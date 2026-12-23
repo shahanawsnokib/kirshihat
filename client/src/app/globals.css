@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+:root {
+  --background: #f7f7ef;
+  --foreground: #18261a;
+  --primary: #275c37;
+  --primary-foreground: #ffffff;
+  --accent: #e8eedf;
+  --border: #d7dfd2;
+  --ring: #427b52;
+  --radius: 0.625rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --radius-md: calc(var(--radius) - 2px);
+}
+
+@layer base {
+  body { @apply bg-background text-foreground; }
+}
