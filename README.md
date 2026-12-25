@@ -30,6 +30,8 @@ npm --prefix server test
 - `client/` contains the Next.js App Router project with TypeScript, Tailwind CSS v4, and shadcn/ui.
 - `server/` contains the Express TypeScript project.
 - `AGENTS.md` describes the rules for agents working in this workspace.
+- [API design](docs/api-design.md) documents endpoints, permissions, and payment callbacks.
+
 - [Architecture](docs/architecture.md) covers roles, collection ownership and payment states.
 - [Implementation plan](docs/implementation-plan.md) maps the assignment to verification steps.
 - [Development flowchart](docs/development-workflow.md) shows the path from local setup to submission.

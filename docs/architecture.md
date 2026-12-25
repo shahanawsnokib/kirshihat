@@ -2,6 +2,10 @@
 
 KrishiHaat lets buyers pre-order upcoming harvests from verified farmer groups. The Next.js App Router client handles public pages and role dashboards. The Express API owns authorization, pricing, inventory, and provider integrations.
 
+See the [system diagram](system-diagram.md) for the project components and their connections.
+
+See the [API design](api-design.md) for route contracts, permissions, and provider callbacks.
+
 ## Roles and routes
 
 | Role | Access |
